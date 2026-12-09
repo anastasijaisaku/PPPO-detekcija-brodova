@@ -1,4 +1,4 @@
-# PPPO-detekcija-brodova
+# PPPO Detekcija brodova
 Detekcija brodova na satelitskim snimcima – PPPO 2025/26
 
 Projekat iz predmeta **Principi prezentacije i prepoznavanja oblika** 25/26
